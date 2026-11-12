@@ -10,5 +10,6 @@
 - [Troubleshooting and FAQ](Troubleshooting-and-FAQ)
 - [Toolhead model](Toolhead-model)
 - [Test coupons](Test-coupons)
+- [PrusaSlicer 3](PrusaSlicer-3)
 - [Credits](Credits)
 - [Releases](https://github.com/discojon/nonplanar-top/releases)
