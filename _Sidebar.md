@@ -10,4 +10,5 @@
 - [Troubleshooting and FAQ](Troubleshooting-and-FAQ)
 - [Toolhead model](Toolhead-model)
 - [Test coupons](Test-coupons)
+- [Credits](Credits)
 - [Releases](https://github.com/discojon/nonplanar-top/releases)

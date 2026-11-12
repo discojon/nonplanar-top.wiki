@@ -11,9 +11,10 @@
 - [Troubleshooting & FAQ](Troubleshooting-and-FAQ)
 - [Toolhead model](Toolhead-model)
 - [Test coupons](Test-coupons)
+- [Credits](Credits)
 
 ![Before and after on the dome coupon](https://raw.githubusercontent.com/discojon/nonplanar-top/main/docs/images/coupon_dome_50mm_before_after.png)
 
-**Status: beta (0.2.0).** Print the [test coupons](Test-coupons) first.
+**Status: beta (0.2.1).** Print the [test coupons](Test-coupons) first.
 
-Download: [Releases](https://github.com/discojon/nonplanar-top/releases)
+Download: [Releases](https://github.com/discojon/nonplanar-top/releases) · Licence: AGPL-3.0-or-later (toolhead data tables CC BY-SA 4.0) · [Credits](Credits)
